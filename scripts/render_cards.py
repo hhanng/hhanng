@@ -81,12 +81,50 @@ def glow_activity(d):
             b += f'<text x="{pts[i][0]:.1f}" y="226" text-anchor="middle" class="s" font-size="11" fill="#8b949e">{lab}</text>'
     return svg(w, h, b)
 
+LEVELS = {"NONE": "#161b22", "FIRST_QUARTILE": "#4d1933", "SECOND_QUARTILE": "#802955",
+          "THIRD_QUARTILE": "#b33a77", "FOURTH_QUARTILE": "#ff6b9d"}
+MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+def glow_heatmap(d):
+    """Contribution calendar in the same layout as GitHub's, glow-themed."""
+    weeks = d["weeks"]; cell, gap = 11, 3; step = cell + gap
+    x0, y0 = 62, 76
+    w = 840; h = y0 + 7 * step + 46
+    b = glow_frame(w, h, "h")
+    b += '<text x="24" y="38" class="s" font-size="12" letter-spacing="2.5" font-weight="700" fill="#ff9ecd">CONTRIBUTION GRAPH</text>'
+    b += f'<text x="816" y="40" text-anchor="end" class="s" font-size="13" fill="#c9d1d9"><tspan font-size="18" font-weight="800" fill="#ffffff">{d["contributions"]:,}</tspan>  contributions in the last year</text>'
+    last_month = None
+    for wi, week in enumerate(weeks):
+        x = x0 + wi * step
+        first = week[0][0]
+        month = int(first[5:7])
+        if month != last_month and int(first[8:10]) <= 7 and wi < len(weeks) - 2:
+            b += f'<text x="{x}" y="{y0-10}" class="s" font-size="10.5" fill="#8b949e">{MONTH_NAMES[month-1]}</text>'
+            last_month = month
+        elif last_month is None:
+            last_month = month
+        for date, count, level, wd in week:
+            y = y0 + wd * step
+            b += (f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{LEVELS.get(level, "#161b22")}"'
+                  f'{"" if level != "NONE" else " stroke=\"#ffffff\" stroke-opacity=\".04\""}><title>{count} on {date}</title></rect>')
+    for wd, lab in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        b += f'<text x="24" y="{y0 + wd*step + 9}" class="s" font-size="10.5" fill="#8b949e">{lab}</text>'
+    ly = y0 + 7 * step + 18
+    lx = 816 - 5 * step - 34
+    b += f'<text x="{lx-8}" y="{ly+9}" text-anchor="end" class="s" font-size="10.5" fill="#8b949e">Less</text>'
+    for i, c in enumerate(LEVELS.values()):
+        b += f'<rect x="{lx + i*step}" y="{ly}" width="{cell}" height="{cell}" rx="2.5" fill="{c}"/>'
+    b += f'<text x="{lx + 5*step + 4}" y="{ly+9}" class="s" font-size="10.5" fill="#8b949e">More</text>'
+    return svg(w, h, b)
+
 STYLES = {"glow": (glow_stats, glow_langs, glow_activity)}
 
 def render(data, style, out):
     os.makedirs(out, exist_ok=True)
     for name, fn in zip(("stats", "languages", "activity"), STYLES[style]):
         open(os.path.join(out, f"{name}.svg"), "w").write(fn(data))
+    if data.get("weeks"):
+        open(os.path.join(out, "contributions.svg"), "w").write(glow_heatmap(data))
 
 if __name__ == "__main__":
     data = json.load(open(sys.argv[1])); render(data, sys.argv[2], sys.argv[3])

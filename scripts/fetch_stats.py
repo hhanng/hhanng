@@ -28,7 +28,7 @@ SUMMARY = """query($login:String!){ user(login:$login){
   repositoriesContributedTo(first:1, includeUserRepositories:true, contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY]){ totalCount }
   contributionsCollection{
     totalCommitContributions totalPullRequestContributions totalIssueContributions
-    contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
+    contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount contributionLevel weekday } } }
   } } }"""
 
 REPOS = """query($login:String!, $after:String){ user(login:$login){
@@ -61,6 +61,9 @@ def main(login, out):
             monthly[(y, m)] = monthly.get((y, m), 0) + day["contributionCount"]
     months = [(MONTHS[int(m) - 1], v) for (y, m), v in list(monthly.items())[-13:]]
 
+    weeks = [[[day["date"], day["contributionCount"], day["contributionLevel"], day["weekday"]]
+              for day in week["contributionDays"]] for week in cc["contributionCalendar"]["weeks"]]
+
     top = sorted(langs.items(), key=lambda kv: -kv[1])[:5] or [("None", 1)]
     data = {
         "stars": stars,
@@ -74,6 +77,7 @@ def main(login, out):
         "monthly": months,
     }
     print(json.dumps(data, indent=1))
+    data["weeks"] = weeks
     render(data, "glow", out)
 
 if __name__ == "__main__":
