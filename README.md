@@ -14,7 +14,7 @@
 <p align="center">
   <img src="https://komarev.com/ghvc/?username=hhanng&label=Profile+Views&color=ff6b9d&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/hhanng?label=Followers&style=flat-square&color=ff6b9d" alt="Followers" />
-  <img src="https://img.shields.io/github/stars-of-user/hhanng?label=Stars&style=flat-square&color=ff6b9d" alt="Stars" />
+  <img src="https://img.shields.io/github/stars/hhanng?label=Stars&style=flat-square&color=ff6b9d" alt="Stars" />
   <img src="https://img.shields.io/github/last-commit/hhanng/hhanng?label=Last+Commit&style=flat-square&color=ff6b9d" alt="Last Commit" />
   <img src="https://img.shields.io/github/repo-size/hhanng/hhanng?label=Repo+Size&style=flat-square&color=ff6b9d" alt="Repo Size" />
 </p>
@@ -36,9 +36,6 @@ I'm a Computer Science student passionate about building AI-driven applications,
   <a href="https://www.linkedin.com/in/hanhanhazel/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-ff6b9d?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/haflfhanz" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-ff6b9d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
 </p>
 
 ---
@@ -59,10 +56,10 @@ I'm a Computer Science student passionate about building AI-driven applications,
 
 <p align="center">
   <a href="https://github.com/hhanng">
-    <img src="https://github-readme-stats.vercel.app/api?username=hhanng&show_icons=true&theme=radical&bg_color=0d1117&title_color=ff6b9d&text_color=ff9ecd&icon_color=ff6b9d&border_radius=10&hide_border=true" alt="GitHub Stats" />
+    <img src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/hhanng">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hhanng&layout=compact&theme=radical&bg_color=0d1117&title_color=ff6b9d&text_color=ff9ecd&border_radius=10&hide_border=true" alt="Top Languages" />
+    <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" />
   </a>
 </p>
 
@@ -71,7 +68,7 @@ I'm a Computer Science student passionate about building AI-driven applications,
 ### 📈 Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hhanng&theme=react-dark&bg_color=0d1117&color=ff6b9d&line=ff9ecd&point=ff6b9d&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" />
 </p>
 
 ---
