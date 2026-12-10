@@ -27,9 +27,7 @@ I'm a Computer Science student passionate about building AI-driven applications,
 ### Tech Stack
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,java,html,css,react,supabase,firebase,vite,streamlit,arduino,git,github,vscode" alt="My Tech Stack" />
-  </a>
+  <img src="./assets/tech-stack.svg" alt="Python, JavaScript, TypeScript, C++, Java, HTML, CSS, React, Supabase, Firebase, Vite, Streamlit, Arduino, Git, GitHub, VS Code" />
 </p>
 
 *Other tools & technologies:* Expo/React Native, Gemini API, Claude API, MediaPipe, ESP32
