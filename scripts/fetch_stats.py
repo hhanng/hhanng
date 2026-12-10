@@ -24,7 +24,7 @@ def gql(query, variables):
 
 SUMMARY = """query($login:String!){ user(login:$login){
   publicRepos: repositories(privacy:PUBLIC){ totalCount }
-  repositoriesContributedTo(first:1, contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY]){ totalCount }
+  repositoriesContributedTo(first:1, includeUserRepositories:true, contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY]){ totalCount }
   contributionsCollection{
     totalCommitContributions totalPullRequestContributions totalIssueContributions
     contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount } } }
