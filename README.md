@@ -5,12 +5,6 @@
 
 ---
 
-### About Me
-
-I'm a Computer Science student passionate about building AI-driven applications, intelligent LLM agents, and computer-vision prototypes. Currently seeking Software Engineering or AI Engineering internship opportunities for 2027!
-
----
-
 ### Tech Stack
 
 <p align="left">
