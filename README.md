@@ -39,9 +39,5 @@
 ### 🐍 Contribution Graph
 
 <p align="center">
-  <img src="./cards/contributions.svg" alt="Contribution graph" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/hhanng/hhanng/output/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%" />
 </p>

@@ -123,8 +123,6 @@ def render(data, style, out):
     os.makedirs(out, exist_ok=True)
     for name, fn in zip(("stats", "languages", "activity"), STYLES[style]):
         open(os.path.join(out, f"{name}.svg"), "w").write(fn(data))
-    if data.get("weeks"):
-        open(os.path.join(out, "contributions.svg"), "w").write(glow_heatmap(data))
 
 if __name__ == "__main__":
     data = json.load(open(sys.argv[1])); render(data, sys.argv[2], sys.argv[3])
