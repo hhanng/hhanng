@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from render_cards import render
 
 API = "https://api.github.com/graphql"
+EXCLUDED_LANGUAGES = {"HTML", "CSS", "SCSS", "Less"}  # markup/styling, not programming languages
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 def gql(query, variables):
@@ -46,6 +47,8 @@ def main(login, out):
         for repo in page["nodes"]:
             stars += repo["stargazerCount"]
             for e in repo["languages"]["edges"]:
+                if e["node"]["name"] in EXCLUDED_LANGUAGES:
+                    continue
                 langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
         if not page["pageInfo"]["hasNextPage"]:
             break
