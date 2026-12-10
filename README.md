@@ -40,10 +40,10 @@ I'm a Computer Science student passionate about building AI-driven applications,
 
 <p align="center">
   <a href="https://github.com/hhanng">
-    <img src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub Stats" />
+    <img src="./cards/stats.svg" alt="GitHub Stats" width="49%" />
   </a>
   <a href="https://github.com/hhanng">
-    <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Most Commit Language" />
+    <img src="./cards/languages.svg" alt="Top Languages" width="49%" />
   </a>
 </p>
 
@@ -52,7 +52,7 @@ I'm a Computer Science student passionate about building AI-driven applications,
 ### 📈 Activity Graph
 
 <p align="center">
-  <img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" />
+  <img src="./cards/activity.svg" alt="Contribution activity" width="100%" />
 </p>
 
 ---
