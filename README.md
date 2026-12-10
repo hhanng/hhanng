@@ -15,7 +15,7 @@
 
 ---
 
-### 📊 GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <a href="https://github.com/hhanng">
@@ -28,7 +28,7 @@
 
 ---
 
-### 📈 Activity Graph
+### Activity Graph
 
 <p align="center">
   <img src="./cards/activity.svg" alt="Contribution activity" width="100%" />
@@ -36,7 +36,7 @@
 
 ---
 
-### 🐍 Contribution Graph
+### Contribution Graph
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/hhanng/hhanng/output/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%" />
