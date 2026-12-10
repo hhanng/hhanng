@@ -62,10 +62,3 @@ I'm a Computer Science student passionate about building AI-driven applications,
 <p align="center">
   <img src="https://raw.githubusercontent.com/hhanng/hhanng/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
-
----
-
-<!-- Footer -->
-<p align="center">
-  <img src="./assets/footer.svg" alt="See you in the next commit" width="100%" />
-</p>
