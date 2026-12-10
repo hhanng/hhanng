@@ -11,19 +11,6 @@ I'm a Computer Science student passionate about building AI-driven applications,
 
 ---
 
-### Let's Connect
-
-<p align="left">
-  <a href="https://hhanng.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-ff6b9d?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/hanhanhazel/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-ff6b9d?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
 ### Tech Stack
 
 <p align="left">
