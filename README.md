@@ -3,12 +3,6 @@
   <img src="./assets/header.svg" alt="Han Han Nguyen: CS student in Dallas building AI apps, agents and computer-vision prototypes" width="100%" />
 </p>
 
-<!-- Badges Row -->
-<p align="center">
-  <a href="https://github.com/hhanng?tab=followers"><img src="https://img.shields.io/github/followers/hhanng?label=Followers&style=for-the-badge&color=ff6b9d&labelColor=30363d" alt="Followers" /></a>
-  <a href="https://github.com/hhanng?tab=repositories"><img src="https://img.shields.io/github/stars/hhanng?label=Stars&style=for-the-badge&color=ff6b9d&labelColor=30363d" alt="Stars" /></a>
-</p>
-
 ---
 
 ### About Me
@@ -71,9 +65,7 @@ I'm a Computer Science student passionate about building AI-driven applications,
 
 ---
 
-<!-- Footer Banner -->
+<!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ff9ecd&height=120&section=footer&animation=fadeIn" alt="Footer Banner" />
+  <img src="./assets/footer.svg" alt="See you in the next commit" width="100%" />
 </p>
-
-<p align="center">See you in the next commit </p>
