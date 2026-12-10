@@ -1,22 +1,12 @@
-<!-- Header Banner -->
+<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ff9ecd&height=180&section=header&text=Han%20Han%20Nguyen&fontSize=36&animation=fadeIn&fontColor=0d1117" alt="Header Banner" />
-</p>
-
-<!-- Typing Animation -->
-<p align="center">
-  <a href="https://github.com/hhanng">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=ff6b9d&center=true&vCenter=true&width=550&height=50&lines=CS+Student+in+Dallas;Building+AI+Apps+%26+Agents;Computer+Vision+%26+ESP32+Maker;Open+to+2027+Internships" alt="Typing SVG" />
-  </a>
+  <img src="./assets/header.svg" alt="Han Han Nguyen: CS student in Dallas building AI apps, agents and computer-vision prototypes" width="100%" />
 </p>
 
 <!-- Badges Row -->
 <p align="center">
-  <img src="https://komarev.com/ghvc/?username=hhanng&label=Profile+Views&color=ff6b9d&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/hhanng?label=Followers&style=flat-square&color=ff6b9d" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/hhanng?label=Stars&style=flat-square&color=ff6b9d" alt="Stars" />
-  <img src="https://img.shields.io/github/last-commit/hhanng/hhanng?label=Last+Commit&style=flat-square&color=ff6b9d" alt="Last Commit" />
-  <img src="https://img.shields.io/github/repo-size/hhanng/hhanng?label=Repo+Size&style=flat-square&color=ff6b9d" alt="Repo Size" />
+  <a href="https://github.com/hhanng?tab=followers"><img src="https://img.shields.io/github/followers/hhanng?label=Followers&style=for-the-badge&color=ff6b9d&labelColor=30363d" alt="Followers" /></a>
+  <a href="https://github.com/hhanng?tab=repositories"><img src="https://img.shields.io/github/stars/hhanng?label=Stars&style=for-the-badge&color=ff6b9d&labelColor=30363d" alt="Stars" /></a>
 </p>
 
 ---
