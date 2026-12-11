@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./assets/header.svg" alt="Han Han Nguyen: CS student building AI apps, agents and computer-vision prototypes" width="100%" />
+  <img src="./assets/header.svg" alt="Han Han Nguyen" width="100%" />
 </p>
 
 ---
